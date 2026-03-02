@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneha Singh | AI Engineer</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --text: #334155;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            margin: 0;
+            background: var(--light);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header */
+        header {
+            background: var(--dark);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        h1 { margin: 0; font-size: 2.5rem; }
+        .subtitle { color: #94a3b8; font-size: 1.2rem; margin-top: 10px; }
+        .social-links { margin-top: 20px; }
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            border: 1px solid white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+        .social-links a:hover { background: white; color: var(--dark); }
+        
+        /* Sections */
+        section { padding: 3rem 0; }
+        h2 { border-bottom: 3px solid var(--primary); display: inline-block; margin-bottom: 1.5rem; }
+        
+        /* Skills */
+        .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag {
+            background: #e2e8f0;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        
+        /* Projects */
+        .project-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+        .project-card:hover { transform: translateY(-5px); }
+        .project-title { font-size: 1.25rem; font-weight: bold; color: var(--dark); }
+        .tech-stack { color: var(--primary); font-size: 0.9rem; margin: 10px 0; }
+        
+        /* Contact */
+        .contact-btn {
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>R Sneha Singh</h1>
+            <p class="subtitle">AI & Machine Learning Engineer | Researcher</p>
+            <div class="social-links">
+                <a href="mailto:snehasingh9036@gmail.com">Email Me</a>
+                <a href="https://www.linkedin.com/in/sneha-singh-ssy" target="_blank">LinkedIn</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2>About Me</h2>
+        <p>
+            I am a final-year AI/ML engineering student based in Bengaluru. My passion lies in bridging the gap between theoretical AI models and real-world applications. 
+            I have published research in UGC CARE journals and have hands-on experience building systems for Education Tech and HR Tech.
+        </p>
+    </section>
+
+    <section style="background: white;">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Machine Learning</span>
+                <span class="skill-tag">NLP</span>
+                <span class="skill-tag">Computer Vision (OpenCV)</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Google Cloud Platform</span>
+                <span class="skill-tag">Deep Learning (CNNs)</span>
+                <span class="skill-tag">Data Visualization</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Featured Projects</h2>
+        
+        <div class="project-card">
+            <div class="project-title">SmartLearn: AI Personalized Learning</div>
+            <div class="tech-stack">Python • NLP • Scikit-learn</div>
+            <p>Designed an adaptive learning platform that analyzes student behavior to recommend personalized content. Integrated multilingual support and real-time feedback mechanisms.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-title">Resume Screening System</div>
+            <div class="tech-stack">Python • TF-IDF • Cosine Similarity</div>
+            <p>Automated HR workflows by building a parser that extracts skills from resumes and matches them against job descriptions with high accuracy.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-title">Facial Emotion Detection</div>
+            <div class="tech-stack">Deep Learning • CNN • OpenCV</div>
+            <p>Built a real-time emotion recognition system capable of classifying 7 distinct human emotions from live video feeds.</p>
+        </div>
+    </section>
+
+    <section style="background: var(--dark); color: white; text-align: center; padding: 2rem 0;">
+        <div class="container">
+            <h2>Let's Work Together</h2>
+            <p>I am currently open to AI/ML Engineering Internships.</p>
+            <br>
+            <a href="mailto:snehasingh9036@gmail.com" class="contact-btn" style="background: white; color: var(--dark);">Get In Touch</a>
+        </div>
+    </section>
+
+</body>
+</html>
